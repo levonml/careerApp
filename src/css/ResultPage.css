@@ -1,0 +1,24 @@
+* {
+    box-sizing: border-box;
+}
+
+.result-page {
+    padding: 40px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.again-link {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.again-link a {
+    color: #007bff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.again-link a:hover {
+    text-decoration: underline;
+}

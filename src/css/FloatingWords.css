@@ -1,0 +1,28 @@
+.floating-container {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: transparent;
+    color: #fff;
+    font-family: "Segoe UI", sans-serif;
+    user-select: none;
+}
+
+.floating-word {
+    position: absolute;
+    font-size: 1.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+    will-change: transform;
+    transition: transform 0.05s linear;
+}
+
+.floating-word.name1 {
+    color: #35a777;
+}
+
+.floating-word.name2 {
+    color: #e0407b;
+}
